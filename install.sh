@@ -2,7 +2,7 @@
 # Do not edit it here: the next release run overwrites every change.
 set -eu
 
-version="0.2.3"
+version="0.2.4"
 
 case "$(uname -s)" in
   Linux) os="linux" ;;
@@ -15,11 +15,11 @@ esac
 case "$(uname -m)" in
   x86_64 | amd64)
     arch="x64"
-    sha256="b55fc82c1a48503bf83c12d0ff9f679fbb79db50ed235272189e8d1178f08729"
+    sha256="3def709da2e6bffaa2cd55ec3a86c6317d8fd03f2459a01a51f42d6760a46b67"
     ;;
   aarch64 | arm64)
     arch="arm64"
-    sha256="11aa28a5c7f75eac2414d1b3b081358cf33c4cd9a39712285d9d187706dde984"
+    sha256="310e742381a3857f80926a61f24b312119a2c702d653c6237296ccc7fab4444e"
     ;;
   *)
     echo "ozc: no ozc is built for $(uname -m)" >&2
