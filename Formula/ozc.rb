@@ -3,9 +3,9 @@
 class Ozc < Formula
   desc "Plugin host and installer for what ozaco releases"
   homepage "https://github.com/ozaco/apps"
-  url "https://github.com/ozaco/apps/releases/download/ozc-v0.2.3/ozc-0.2.3-darwin-arm64.tar.gz"
-  version "0.2.3"
-  sha256 "03a4ba4f6d0cfb1df56ba259ef831730b9a0e9192f6a3f26e67492856f36a15d"
+  url "https://github.com/ozaco/apps/releases/download/ozc-v0.2.4/ozc-0.2.4-darwin-arm64.tar.gz"
+  version "0.2.4"
+  sha256 "040806e3bba82ae28e20eb0ad28ce94a8d7d8ed306f07ee6c8ae4702d44d87b5"
 
   livecheck do
     url :stable
