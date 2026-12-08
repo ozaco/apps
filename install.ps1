@@ -3,14 +3,14 @@
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 
-$version = "0.2.3"
+$version = "0.2.4"
 
 $arch = switch ($env:PROCESSOR_ARCHITECTURE) {
   "AMD64" { "x64" }
   "ARM64" { "arm64" }
   default { throw "ozc: no ozc is built for $env:PROCESSOR_ARCHITECTURE" }
 }
-$sha256 = @{ x64 = "843fd6c997399236abacc64398250be7607cbcf7769f14966b0d2e6f9cfc8f2a"; arm64 = "be35f006511e0ff93be6ff16c81187c9387d5780f05af2390280f2179ca85bfb" }[$arch]
+$sha256 = @{ x64 = "62ac3465a28ade6e905893dc536dfce2ef8fbe72651e248efd6cb3bffbbdf989"; arm64 = "0607cbdaf59f8624f5fe463a7fd26e917cb6727b4727b4e8e2501af94dd81abc" }[$arch]
 
 if (-not $sha256) {
   throw "ozc: ozc $version was not released for win32-$arch"
